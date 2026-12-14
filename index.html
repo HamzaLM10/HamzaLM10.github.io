@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hamza Afif, Flutter Developer</title><meta name="description" content="Flutter developer in Damascus. Mobile apps Bite Go and Task Manager, with screenshots and code.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fbfcfb;--ink:#1c2321;--head:#1f3d36;--muted:#56635f;--accent:#c4481b;--line:#dbe3e0;--bite:#fdeee6;--task:#f1e7da}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1c19;--ink:#e6eeeb;--head:#f2f8f6;--muted:#9fb1ac;--accent:#ff8a5c;--line:#2a3f39;--bite:#2b1d16;--task:#261b12}}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:1.0625rem/1.6 Figtree,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;color:var(--head);line-height:1.05}
+a{color:var(--accent)}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+nav{display:flex;justify-content:flex-end;gap:1.5rem;padding:1.25rem 0}nav a{color:var(--head);text-decoration:none;font-weight:600}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:2rem;align-items:center;padding:2rem 0 4.5rem}
+h1{font-size:clamp(3rem,8vw,5.5rem);letter-spacing:-.03em;font-weight:800}
+.role{font-size:1.35rem;font-weight:600;margin:1rem 0}.hero p{max-width:34rem}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.btn{display:inline-block;background:var(--head);color:var(--bg);padding:.7rem 1.2rem;border-radius:10px;text-decoration:none;font-weight:600}
+.btn.alt{background:none;color:var(--head);border:2px solid var(--line)}
+.fan{display:flex;justify-content:center;align-items:center}
+.fan img{width:40%;height:auto;border-radius:22px;border:5px solid #111;box-shadow:0 24px 40px #0004;margin-inline:-5%}
+.fan img:nth-child(1){transform:rotate(-9deg)}.fan img:nth-child(2){width:45%;z-index:1;position:relative}.fan img:nth-child(3){transform:rotate(9deg)}
+h2{font-size:2.25rem;margin-bottom:1.5rem}
+.project{padding:3.5rem 0 2rem}.bite{background:var(--bite)}.task{background:var(--task)}
+.info{display:grid;grid-template-columns:1.2fr 1fr;gap:2.5rem;align-items:start}
+h3{font-size:2rem}.kind,.stack{color:var(--muted)}.info p{margin:.5rem 0}.info .btn{margin-top:1rem}.points{padding-left:1.1rem}.points li{margin-bottom:.5rem}
+.strip{display:flex;gap:1.25rem;overflow-x:auto;list-style:none;padding:2rem max(1.25rem,calc((100% - 1080px)/2)) 1rem;scroll-snap-type:x proximity}
+.strip li{flex:0 0 220px;scroll-snap-align:center;text-align:center;font-size:.95rem;color:var(--muted)}
+.shot{border:0;background:none;padding:0;cursor:zoom-in;display:block;width:100%}.shot img{display:block;width:100%;height:auto;border-radius:20px;border:4px solid #111}
+section.about{padding:4rem 0;display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+dl dt{font-weight:600;color:var(--head)}dl dd{margin-bottom:1rem;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:3rem 0}
+dialog{margin:auto;border:0;background:none;max-width:95vw}dialog::backdrop{background:#000c}dialog img{display:block;max-height:92vh;max-width:95vw;border-radius:18px;cursor:zoom-out}
+@media(max-width:760px){.hero,.info,section.about{grid-template-columns:1fr}.strip li{flex-basis:190px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="wrap"><nav><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<div class="hero"><div><h1>Hamza Afif</h1><p class="role">Flutter Developer and Information Technology Engineer</p>
+<p>I build complete mobile apps, from the interface to state management, navigation and testing. Based in Damascus.</p>
+<div class="actions"><a class="btn" href="#projects">See my apps</a><a class="btn alt" href="https://github.com/HamzaLM10">GitHub profile</a></div></div>
+<div class="fan"><img src="images/task_projects.jpg" alt="" width="540" height="1170"><img src="images/bite_01_restaurants.jpg" alt="" width="540" height="1170"><img src="images/task_home.jpg" alt="" width="540" height="1170"></div></div></header>
+<main><section id="projects"><h2 class="wrap">Projects</h2><article class="project bite"><div class="wrap info"><div><h3>Bite Go</h3><p class="kind">Personal portfolio project, 2026</p><p>A food delivery app: browse restaurants, order from a menu and follow the order on a map. It runs on a mock data layer, ready for a real REST API.</p><p class="stack">Flutter, Dart, Bloc and Cubit, go_router, flutter_map</p><a class="btn" href="https://github.com/HamzaLM10/bite_go">View code on GitHub</a></div><ul class="points"><li>Debounced search, cuisine filters and favorites</li><li>Single-restaurant cart and checkout</li><li>Order tracking with a status timeline and map</li><li>50+ unit and widget tests</li></ul></div><ul class="strip" tabindex="0" aria-label="Bite Go screenshots"><li><button type="button" class="shot" aria-label="Enlarge: Restaurants"><img src="images/bite_01_restaurants.jpg" width="540" height="1169" alt="Restaurants" loading="lazy"></button><span>Restaurants</span></li><li><button type="button" class="shot" aria-label="Enlarge: Menu"><img src="images/bite_02_menu.jpg" width="540" height="1169" alt="Menu" loading="lazy"></button><span>Menu</span></li><li><button type="button" class="shot" aria-label="Enlarge: Cart"><img src="images/bite_03_cart.jpg" width="540" height="1169" alt="Cart" loading="lazy"></button><span>Cart</span></li><li><button type="button" class="shot" aria-label="Enlarge: Checkout"><img src="images/bite_04_checkout.jpg" width="540" height="1169" alt="Checkout" loading="lazy"></button><span>Checkout</span></li><li><button type="button" class="shot" aria-label="Enlarge: Order tracking"><img src="images/bite_05_tracking.jpg" width="540" height="1169" alt="Order tracking" loading="lazy"></button><span>Order tracking</span></li><li><button type="button" class="shot" aria-label="Enlarge: Dark mode"><img src="images/bite_07_dark.jpg" width="540" height="1169" alt="Dark mode" loading="lazy"></button><span>Dark mode</span></li><li><button type="button" class="shot" aria-label="Enlarge: Favorites"><img src="images/bite_09_favorites.jpg" width="540" height="1169" alt="Favorites" loading="lazy"></button><span>Favorites</span></li></ul></article><article class="project task"><div class="wrap info"><div><h3>Task Manager</h3><p class="kind">Independent project, 2026</p><p>A team management app for managers, built on an existing REST API. The backend is not included in the public code.</p><p class="stack">Flutter, Bloc and Cubit, Clean Architecture, get_it, Dio, Drift</p><a class="btn" href="https://github.com/HamzaLM10/task-manager-showcase">View code on GitHub</a></div><ul class="points"><li>Projects, tasks, comments and attachments</li><li>Members, roles and permissions</li><li>Offline caching, Arabic and English, light and dark</li><li>Biometric login and password recovery</li></ul></div><ul class="strip" tabindex="0" aria-label="Task Manager screenshots"><li><button type="button" class="shot" aria-label="Enlarge: Dashboard"><img src="images/task_home.jpg" width="540" height="1169" alt="Dashboard" loading="lazy"></button><span>Dashboard</span></li><li><button type="button" class="shot" aria-label="Enlarge: Projects"><img src="images/task_projects.jpg" width="540" height="1169" alt="Projects" loading="lazy"></button><span>Projects</span></li><li><button type="button" class="shot" aria-label="Enlarge: Project details"><img src="images/task_project_details.jpg" width="540" height="1169" alt="Project details" loading="lazy"></button><span>Project details</span></li><li><button type="button" class="shot" aria-label="Enlarge: Tasks"><img src="images/task_tasks.jpg" width="540" height="1169" alt="Tasks" loading="lazy"></button><span>Tasks</span></li><li><button type="button" class="shot" aria-label="Enlarge: Roles"><img src="images/task_roles.jpg" width="540" height="1169" alt="Roles" loading="lazy"></button><span>Roles</span></li><li><button type="button" class="shot" aria-label="Enlarge: Archive"><img src="images/task_archive.jpg" width="540" height="1169" alt="Archive" loading="lazy"></button><span>Archive</span></li><li><button type="button" class="shot" aria-label="Enlarge: Dark mode"><img src="images/task_dark_mode.jpg" width="540" height="1169" alt="Dark mode" loading="lazy"></button><span>Dark mode</span></li><li><button type="button" class="shot" aria-label="Enlarge: Arabic layout"><img src="images/task_arabic.jpg" width="540" height="1170" alt="Arabic layout" loading="lazy"></button><span>Arabic layout</span></li></ul></article></section>
+<section id="about" class="wrap about"><div><h2>Experience and education</h2><dl>
+<dt>Flutter Developer, ReemLink</dt><dd>October 2026 to present</dd>
+<dt>B.Sc. in Information Technology Engineering (Software Engineering)</dt><dd>Damascus University, graduated January 2026</dd>
+<dt>University team projects</dt><dd>Travel and visa booking (graduation project), e-pharmacy and cinema booking apps</dd></dl></div>
+<div><h2>Skills</h2><dl>
+<dt>Mobile</dt><dd>Flutter, Dart, Bloc and Cubit, go_router, Material 3, RTL</dd>
+<dt>Architecture and quality</dt><dd>Repository pattern, feature-first layers, unit and widget testing</dd>
+<dt>Integration and tools</dt><dd>REST APIs, flutter_map, Firebase (basic), Git and GitHub, Java</dd>
+<dt>Languages</dt><dd>Arabic (native), English (good)</dd></dl></div></section></main>
+<footer id="contact"><div class="wrap"><h2>Get in touch</h2><p><a href="mailto:hmztghwn@gmail.com">hmztghwn@gmail.com</a></p></div></footer>
+<dialog><img alt=""></dialog>
+<script>
+const d=document.querySelector('dialog'),big=d.querySelector('img');
+document.querySelectorAll('.shot').forEach(b=>b.onclick=()=>{const i=b.querySelector('img');big.src=i.src;big.alt=i.alt;d.showModal()});
+d.onclick=()=>d.close();
+</script></body></html>
